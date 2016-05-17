@@ -10,8 +10,13 @@ In essence, all of the work that you'll be doing on your machine will be pushed 
 
 - Upstream: This is the term used to describe lmucs/seaver-connect. You will have needed to create a new remote tag for this using the SSH URL in order for git bash to recognize this name, but as you will not be committing/pushing directly to this there is no real need to do so formally.
 
+- Remote: This is the term used to describe a server-side repo such as origin and upstream.
+
 In order to add lmucs/seaver-connect as a new remote, type:
-    git remote add upstream git@github.com:lmucs/seaver-connect.gi
+    `git remote add upstream git@github.com:lmucs/seaver-connect.git`
+
+In order to change origin to use the SSH URL instead of the HTTPS URL to avoid repetitive login, type:
+    `git remote set-url origin [your SSH URL goes here]`
 
 # Setting up a server-side repo
 
@@ -22,20 +27,19 @@ Before initiating a pull request, make sure origin is up to date with upstream
 # Setting up a local repo
 
 - In git bash of the local directory that you would like to clone origin into, type:
-    git clone [your origin URL goes here]
+    `git clone [your origin URL goes here]`
 
 # Pushing code to origin
 
 - Add the changes that you've made to your local git repository using:
-    git add [your file name goes here]
+    `git add [your file name goes here]`
 - Then after you've aggregated all of the changes that you've made for the current commit, use:
-    git commit [optional: -c "commit message goes here"]
+    `git commit [optional: -c "commit message goes here"]`
 - This will commit all of the files that you had added to that commit prior. Finally, to push this commit out to origin using:
-    git push origin [optional: branch]
-- Including origin in that command is probably optional, but include it anyway to be 
+    `git push [optional: remote] [optional: branch]` 
 
 - Alternatively, if you wish to just add all the changes in your current directory, ignore all of the git adds prior and just type:
-    git commit -a
+    `git commit -a`
 
 
 While in vim (the virtual machine after you initiate a commit) ESC -> type ":wq" -> ENTER to save your commit. ":wq" means save and quit. If you wish to quit without saving, type ":q".
