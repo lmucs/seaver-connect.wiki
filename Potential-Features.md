@@ -1,9 +1,9 @@
-# Educational Features
+# Educational
 
 - Organize tutoring sessions
 - Organize your class schedule
 
-# Social Features
+# Social
 
 - Connect with other students or other alumni
 - Discover events happening around campus
@@ -12,7 +12,7 @@
 - View the LMU community on a world-wide map
 - Join and Discover clubs to join
 
-# Networking Features
+# Networking
 
 - Find/Post Jobs and Internships
 - Connect with mentors and potential interns/workers
