@@ -38,6 +38,8 @@ In order to add lmucs/seaver-connect as a new remote, type:
 - Alternatively, if you wish to just add all the changes in your current directory, ignore all of the git adds prior and just type:
     git commit -a
 
+- Notes:
+- While in vim (the virtual machine after you initiate a commit) ESC -> type ":wq" -> ENTER to save your commit. ":wq" means save and quit. If you wish to quit without saving, type ":q".
 # Code review process for adding code to upstream
 
 - Once you are happy with the state of origin and believe that your fork should be reintegrated with upstream, initiate a pull request. 
